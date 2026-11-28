@@ -57,11 +57,11 @@ With combined features at window 19, random undersampling increased XGBoost's bi
 
 Balancing the training data can improve detection of binding residues, but more detections may come at the cost of false positives. The combined-feature models use different hyperparameters from the single-representation baselines, so the effect of feature fusion cannot be isolated.
 
-[View the selected experimental results (CSV)](results.csv)
+[View the selected experimental results (CSV)](results-/results.csv)
 
 ## Running the experiments
 
-1. Install dependencies using `pip install -r requirements.txt`.
+1. Install dependencies using `pip install -r notebooks/requirements.txt`.
 2. Open a notebook from `notebooks/` in Google Colab or Jupyter.
 3. Provide the complete matching training and testing feature files and update the paths if needed.
 4. Run the notebook cells sequentially.
