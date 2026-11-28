@@ -41,7 +41,7 @@ The following figures summarize the saved outputs of the updated experiments. F1
 
 ### 1. Effect of window size and feature representation
 
-![Binding-class F1 and ROC-AUC across window sizes and feature types](figures/01_context_and_features.png)
+![Binding-class F1 and ROC-AUC across window sizes and feature types](results-/figures/01_context_and_features.png)
 
 - Physicochemical features achieved higher ROC-AUC than k-mer features for all four classifiers at windows 11–17. This does not mean that they performed better on every metric.
 - Random Forest achieved relatively stable binding-class F1 with physicochemical features (0.222–0.227). Increasing the window size did not produce a consistent improvement.
@@ -51,7 +51,7 @@ The open symbols at window 19 indicate provisional k-mer results because test-se
 
 ### 2. Effect of class imbalance handling
 
-![Binding-class precision, recall and F1 before and after random undersampling](figures/02_undersampling_tradeoff.png)
+![Binding-class precision, recall and F1 before and after random undersampling](results-/figures/02_undersampling_tradeoff.png)
 
 With combined features at window 19, random undersampling increased XGBoost's binding-class recall from 0.030 to 0.641 and F1 from 0.057 to 0.219, while precision fell from 0.440 to 0.132. For Random Forest, recall increased from 0.392 to 0.649, but F1 decreased from 0.240 to 0.213.
 
